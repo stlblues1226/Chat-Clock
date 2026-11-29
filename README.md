@@ -19,6 +19,17 @@ Get Chat Clock from the [Firefox Add-ons page](https://addons.mozilla.org/addon/
 - **Settings do not transfer between computers.** Your template, time format and date format are saved in the browser where you set them. They do not carry over to other computers, operating systems or Firefox Sync. This is on purpose, for privacy and security: nothing about your settings leaves your computer. Set them again on each computer you use.
 - **Tested on five Linux systems.** It has not been tested on Windows or macOS.
 
+## Reporting a problem
+
+Found a bug or have an idea? Please [open an issue](https://github.com/stlblues1226/Chat-Clock/issues). It helps to include:
+
+- Your Firefox version and operating system
+- Which AI chat site you were using
+- What the stamp showed (or didn't show), and what you expected
+- Your Chat Clock version, from the Add-ons Manager (about:addons)
+
+Please don't paste private chat content into an issue. The stamp text on its own is enough.
+
 ## Credit
 
 Chat Clock is a modified fork of [AI-Watch](https://github.com/Alcaviggia/ai-watch)
