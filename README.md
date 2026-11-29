@@ -9,6 +9,10 @@ locally in your browser, makes no network requests, and collects no data.
 Works with ChatGPT, Claude, Gemini, Mistral, Perplexity and Grok, plus other
 AI sites you choose to allow.
 
+## Install
+
+Get Chat Clock from the [Firefox Add-ons page](https://addons.mozilla.org/addon/chat-clock/).
+
 ## Good to know
 
 - **Desktop Firefox only.** Chat Clock is made for Firefox on desktop computers. It is not offered for Firefox on Android and has not been tested there.
