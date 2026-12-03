@@ -52,6 +52,7 @@ export function appendToComposer(composer: HTMLElement, text: string): void {
   const doc = composer.ownerDocument;
   const lines = text.split('\n');
   const hasContent = (composer.textContent ?? '').trim() !== '';
+  const before = composer.textContent ?? '';
 
   let execOk = true;
   try {
@@ -67,7 +68,12 @@ export function appendToComposer(composer: HTMLElement, text: string): void {
     execOk = false;
   }
 
-  if (!execOk) {
+  const after = composer.textContent ?? '';
+  const stampLanded =
+    after.length > before.length &&
+    lines.filter((l) => l !== '').every((l) => after.includes(l));
+
+  if (!execOk && !stampLanded) {
     // DOM fallback: one <p> per line (ProseMirror-compatible structure).
     for (const line of lines) {
       const p = doc.createElement('p');
