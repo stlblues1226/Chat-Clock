@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.3 — (2026-12-03)
+
+- Fixed the stamp sometimes being added twice to a message on claude.ai. The
+  fallback insert now runs only if the stamp is not already in the message
+  box.
+
 ## 1.9.2 — (2026-11-25)
 
 - No code changes. First version submitted for public listing on
