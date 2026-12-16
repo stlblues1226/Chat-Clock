@@ -29,6 +29,7 @@ function moveCaretToEnd(composer: HTMLElement): void {
   range.collapse(false);
   selection.removeAllRanges();
   selection.addRange(range);
+  doc.dispatchEvent(new Event('selectionchange'));
 }
 
 /**
@@ -57,6 +58,7 @@ export function appendToComposer(composer: HTMLElement, text: string): void {
   let execOk = true;
   try {
     if (hasContent) {
+      execOk = doc.execCommand('insertParagraph', false) && execOk;
       execOk = doc.execCommand('insertParagraph', false) && execOk;
     }
     for (let i = 0; i < lines.length; i++) {
