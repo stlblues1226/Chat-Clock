@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.4 (2026-12-16)
+
+- Fix: pressing Enter with the cursor in the middle of a message inserted the timestamp at the cursor, splitting the message. The timestamp now goes at the end.
+- A blank line now separates the end of the message from the timestamp.
+
 ## 1.9.3 — (2026-12-03)
 
 - Fixed the stamp sometimes being added twice to a message on claude.ai. The
